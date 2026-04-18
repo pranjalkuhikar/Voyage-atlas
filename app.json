@@ -1,17 +1,20 @@
 {
   "expo": {
-    "name": "example",
-    "slug": "example",
+    "name": "Voyage Atlas",
+    "slug": "voyage-atlas",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "example",
+    "scheme": "voyageatlas",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
+      "bundleIdentifier": "com.pranjalkuhikar.voyageatlas",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.pranjalkuhikar.voyageatlas",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -44,6 +47,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d5eff057-cf18-407a-8562-464f0df2f048"
+      }
     }
   }
 }
